@@ -13,10 +13,10 @@ This folder contains only stroke and glyph-shape data. It contains no lesson con
 |---|---|---|---|
 | `kana-strokes.json` | Stroke paths and stroke-number positions of the hiragana and katakana, in stroke order | 163 | CC BY-SA 3.0 (adapted from KanjiVG) |
 | `kanji-strokes.json` | Stroke paths and stroke-number positions of 13 kanji used in the stroke-order quiz (万 上 中 九 右 女 左 必 書 母 生 田 車) | 13 | CC BY-SA 3.0 (adapted from KanjiVG) |
-| `vocab-kanji-strokes.json` | Stroke paths and stroke-number positions of the kanji used in the word book and the kanji list | 725 | CC BY-SA 3.0 (adapted from KanjiVG) |
+| `vocab-kanji-strokes.json` | Stroke paths and stroke-number positions of the kanji used in the word book and the kanji list | 749 | CC BY-SA 3.0 (adapted from KanjiVG) |
 | `kana-brush.json` | Brush-shaped strokes for the kana stroke-order animation: variable-width disks along the KanjiVG centre lines, stroke-end shapes (tome / hane / harai), timing tables, label and number positions | 163 | CC BY-SA 3.0 (adapted from KanjiVG) |
 | `kana-glyphs.json` | Kana glyph outlines aligned to the KanjiVG strokes. `d` = outlines from the Klee One SemiBold font. `m`, `v`, `w`, `r`, `n` = KanjiVG strokes adapted to the glyph (masks, lines, widths, per-stroke regions, number positions) | 163 | `d`: SIL Open Font License 1.1 (see `OFL.txt`). `m`, `v`, `w`, `r`, `n`: CC BY-SA 3.0 (adapted from KanjiVG) |
-| `note-strokes.json` | Per-stroke regions, lines and widths for the word-notebook tracing animation (kanji and kana). The KanjiVG centre lines were moved onto the Klee One glyphs and each glyph was divided among its strokes. Values are stored in a compact text encoding (decoded by the app) | 886 (724 kanji, 162 kana) | CC BY-SA 3.0 (adapted from KanjiVG). The region boundaries follow the Klee One glyph outlines (SIL Open Font License 1.1, see `OFL.txt`) |
+| `note-strokes.json` | Per-stroke regions, lines and widths for the word-notebook tracing animation (kanji and kana). The KanjiVG centre lines were moved onto the Klee One glyphs and each glyph was divided among its strokes. Values are stored in a compact text encoding (decoded by the app) | 910 (748 kanji, 162 kana) | CC BY-SA 3.0 (adapted from KanjiVG). The region boundaries follow the Klee One glyph outlines (SIL Open Font License 1.1, see `OFL.txt`) |
 | `make_kana_strokes.py` | Script used to make `kana-strokes.json` (October 2026 version) | — | — |
 | `OFL.txt` | Copyright notice of Klee One and the full text of the SIL Open Font License 1.1 | — | — |
 
@@ -49,7 +49,8 @@ You may share and adapt the KanjiVG-derived data under the terms of CC BY-SA 3.0
 
 | App data | Date | Matches |
 |---|---|---|
-| This folder | 2026-11-29 | My Japanese app source `8b1f039c` (content packs `ja-2026.11.28-4`), stroke data last changed in `028560c4` (2026-11-28) |
+| This folder | 2026-12-23 | My Japanese app 1.2.5 (content packs `ja-2026.12.23-3`), stroke data last changed in `ff4f208c` (2026-12-22): `vocab-kanji-strokes.json` and `note-strokes.json` gained 24 kanji |
+| Previous update | 2026-11-29 | App source `8b1f039c` (content packs `ja-2026.11.28-4`): 725 kanji in `vocab-kanji-strokes.json` |
 | Previous update | 2026-10-24 | `kanji-strokes.json`, older `kana-brush.json` and `kana-glyphs.json` |
 | First version | 2026-10-23 | `kana-strokes.json` |
 
@@ -58,10 +59,10 @@ SHA-256 of the files in this version:
 ```
 837718741236c2c427b87caa5cc398a5dc77a68ed8d1ecdf6c36dd1c6b47c83c  kana-strokes.json
 59543f7ca3428902124445256c4a3e7d684d52aa71e672416182fd854274316d  kanji-strokes.json
-9054de145571a624cfca4bb077a3e843995f607b80fee240aa688b680ad74fd7  vocab-kanji-strokes.json
+18a9d75d54f500273acd9254084b55ecfe5cecf3589f01d6705afe38706515e7  vocab-kanji-strokes.json
 83640b2cfd315dd25138516e9b304c4dede42d8e1f93c5e3feabf5537591a989  kana-brush.json
 51c03259be22e110c2ef329e150bcb86973c934d005bdeeb857211dab818aa5f  kana-glyphs.json
-bf44f3ae3b5e743c65d08379919f15ae3c89851419288d7b31043ac51d608480  note-strokes.json
+545bfa9c456d1d83538197de6e4d417e21f912a7825fe9237634bed9e462953f  note-strokes.json
 ```
 
 ## 日本語
@@ -75,10 +76,10 @@ bf44f3ae3b5e743c65d08379919f15ae3c89851419288d7b31043ac51d608480  note-strokes.j
 |---|---|---|---|
 | `kana-strokes.json` | ひらがな・カタカナの画の線と番号の位置(書き順の順) | 163 | CC BY-SA 3.0(KanjiVG の改変物) |
 | `kanji-strokes.json` | 書き順のクイズの漢字13字の画の線と番号の位置 | 13 | CC BY-SA 3.0(KanjiVG の改変物) |
-| `vocab-kanji-strokes.json` | 単語帳・かんじの一覧の漢字の画の線と番号の位置 | 725 | CC BY-SA 3.0(KanjiVG の改変物) |
+| `vocab-kanji-strokes.json` | 単語帳・かんじの一覧の漢字の画の線と番号の位置 | 749 | CC BY-SA 3.0(KanjiVG の改変物) |
 | `kana-brush.json` | かなの書き順の動きの筆の形(KanjiVG の中心線に沿った太さの変わる円・とめ/はね/はらい・時間の表・ラベルと番号の位置) | 163 | CC BY-SA 3.0(KanjiVG の改変物) |
 | `kana-glyphs.json` | KanjiVG の画に合わせたかなの字形。`d` = Klee One SemiBold の輪郭。`m`・`v`・`w`・`r`・`n` = 字に合わせた KanjiVG の画(型・線・幅・画ごとの範囲・番号の位置) | 163 | `d`:SIL Open Font License 1.1(`OFL.txt`)。`m`・`v`・`w`・`r`・`n`:CC BY-SA 3.0(KanjiVG の改変物) |
-| `note-strokes.json` | ことばノートのなぞりの動きの、画ごとの範囲・線・幅(漢字とかな)。KanjiVG の中心線を Klee One の字に動かし、字を画ごとに分けたもの。値は短い文字の符号で保存(アプリが読み戻す) | 886(漢字724・かな162) | CC BY-SA 3.0(KanjiVG の改変物)。範囲の縁は Klee One の輪郭に沿う(SIL OFL 1.1・`OFL.txt`) |
+| `note-strokes.json` | ことばノートのなぞりの動きの、画ごとの範囲・線・幅(漢字とかな)。KanjiVG の中心線を Klee One の字に動かし、字を画ごとに分けたもの。値は短い文字の符号で保存(アプリが読み戻す) | 910(漢字748・かな162) | CC BY-SA 3.0(KanjiVG の改変物)。範囲の縁は Klee One の輪郭に沿う(SIL OFL 1.1・`OFL.txt`) |
 | `make_kana_strokes.py` | `kana-strokes.json` を作った道具(2026年10月の版) | — | — |
 | `OFL.txt` | Klee One の著作権の表示と SIL Open Font License 1.1 の全文 | — | — |
 
@@ -102,4 +103,4 @@ KanjiVG から作ったデータは、CC BY-SA 3.0 の条件(KanjiVG・Ulrich Ap
 
 ### 版
 
-アプリのソース `8b1f039c`(教材の束 `ja-2026.11.28-4`)と同じデータです(書き順のデータの最後の変更は `028560c4`・2026-11-28)。各ファイルの SHA-256 は上の English の表のとおり。
+アプリ 1.2.5(教材の束 `ja-2026.12.23-3`)と同じデータです(書き順のデータの最後の変更は `ff4f208c`・2026-12-22。`vocab-kanji-strokes.json` と `note-strokes.json` に漢字24字を足しました)。各ファイルの SHA-256 は上の English の表のとおり。
