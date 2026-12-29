@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Japanese – LangApps</title>
+<meta name="description" content="My Japanese – LangApps (iPhone / iPad)">
+<style>
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans","Noto Sans Khmer","Khmer Sangam MN",sans-serif;color:#222;background:#FAF5F4;line-height:1.6}
+main{max-width:480px;margin:0 auto;padding:48px 20px 32px;text-align:center}
+img{width:128px;height:128px;border-radius:28px;box-shadow:0 6px 20px rgba(0,0,0,.12)}
+h1{font-size:26px;margin:20px 0 24px}
+a.dl{display:block;background:#B7282E;color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:16px 20px;border-radius:999px}
+p.free{color:#555;font-size:16px;margin:16px 0 0}
+p.dev{color:#555;font-size:14px;margin:8px 0 0}
+footer{margin-top:48px;font-size:13px;color:#777}footer a{color:#B7282E}
+@media (prefers-color-scheme:dark){body{color:#eee;background:#161413}p.free,p.dev{color:#bbb}footer{color:#999}footer a{color:#e8676c}}
+</style></head>
+<body><main>
+<img src="icon.png" alt="">
+<h1>My Japanese – LangApps</h1>
+<a class="dl" id="dl" href="https://apps.apple.com/app/apple-store/id6824822336?pt=129622290&amp;mt=8&amp;ct=web_get">Download on the App Store</a>
+<p class="free" id="free">Free to download (with ads and in-app purchases)</p>
+<p class="dev">iPhone / iPad</p>
+<footer><a href="../privacy.html">Privacy Policy</a> · Language for Work</footer>
+</main>
+<script>
+// 広告からの行き先(2026-12-29 運営⑨・Yuki が「案内ページ」を選んだ)。?l=vi|id|en|km で文の言語、?ct= を App Store の ct へ渡す。
+// 文はすごろくの動画の終わりの画面(E2・E3)と同じ確認済みの文。km の E3 は投稿文の確認済みの言い方(広告とアプリ内購入の両方)。
+// 外部の読み込み・記録はしない(このページは何も集めない)。
+(function(){
+  var T={
+    vi:{dl:"Tải về trên App Store",free:"Tải miễn phí (có quảng cáo, có mua hàng trong ứng dụng)"},
+    id:{dl:"Unduh di App Store",free:"Gratis (ada iklan dan pembelian dalam aplikasi)"},
+    en:{dl:"Download on the App Store",free:"Free to download (with ads and in-app purchases)"},
+    km:{dl:"ទាញយកនៅ App Store",free:"ទាញយកដោយឥតគិតថ្លៃ មានការផ្សាយពាណិជ្ជកម្ម និងការទិញក្នុងកម្មវិធី"}
+  };
+  var q=new URLSearchParams(location.search);
+  var l=q.get("l"); if(!T[l]) l="en";
+  var ct=q.get("ct")||""; if(!/^[A-Za-z0-9_]{1,40}$/.test(ct)) ct="web_get";
+  document.documentElement.lang=l;
+  document.getElementById("dl").textContent=T[l].dl;
+  document.getElementById("free").textContent=T[l].free;
+  document.getElementById("dl").href="https://apps.apple.com/app/apple-store/id6824822336?pt=129622290&mt=8&ct="+ct;
+})();
+</script>
+</body></html>
